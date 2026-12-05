@@ -19,4 +19,4 @@ while True:
         print("Too high! Try again.")
     else:
         print(f"Congratulations! You've guessed the number {number} in {attempts} attempts.")
-     break    
+         break    
